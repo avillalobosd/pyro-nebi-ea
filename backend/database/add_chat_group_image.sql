@@ -1,0 +1,2 @@
+
+ALTER TABLE chat_groups ADD COLUMN image_url VARCHAR(255) DEFAULT NULL;

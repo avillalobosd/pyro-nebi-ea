@@ -1,0 +1,6 @@
+SET FOREIGN_KEY_CHECKS = 0;
+TRUNCATE TABLE contract_evidence;
+TRUNCATE TABLE contract_history;
+TRUNCATE TABLE crm_interactions;
+TRUNCATE TABLE contracts;
+SET FOREIGN_KEY_CHECKS = 1;
